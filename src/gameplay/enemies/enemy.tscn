@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dhc6w26m12y23"]
+
+[ext_resource type="Script" uid="uid://ch48fp72sh1yy" path="res://src/gameplay/enemies/enemy.gd" id="1_bj521"]
+[ext_resource type="Texture2D" uid="uid://cxxmajuvh485d" path="res://assets/art/test-sprites.png" id="2_leloy"]
+
+[node name="Enemy" type="Node2D" unique_id=731104336]
+script = ExtResource("1_bj521")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=929941113]
+unique_name_in_owner = true
+texture = ExtResource("2_leloy")
+region_enabled = true
+region_rect = Rect2(16, 0, 4, 4)

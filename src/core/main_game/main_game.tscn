@@ -1,0 +1,162 @@
+[gd_scene format=3 uid="uid://de71uy1msh0rg"]
+
+[ext_resource type="Script" uid="uid://bgxsxc270hdxn" path="res://src/core/dungeon_mapper.gd" id="1_6yl8a"]
+[ext_resource type="Script" uid="uid://dthi4nm712wn4" path="res://src/core/main_game/main_game.gd" id="1_n4iq1"]
+[ext_resource type="Script" uid="uid://c6xsmjhjr0c1k" path="res://src/core/gameplay_controller.gd" id="1_tk58t"]
+[ext_resource type="TileSet" uid="uid://bv8l71w7l4kvl" path="res://src/resources/test_tile_set.tres" id="2_6n4xl"]
+[ext_resource type="Script" uid="uid://b8y4x6p56j7bb" path="res://src/core/entity_factory.gd" id="4_n4iq1"]
+[ext_resource type="Script" uid="uid://bb6vbc1kpgnrq" path="res://src/core/inventory_manager.gd" id="5_l0hoa"]
+[ext_resource type="PackedScene" uid="uid://cmh1018ef45jx" path="res://src/gameplay/player/player.tscn" id="5_tk58t"]
+[ext_resource type="Script" uid="uid://co08xfn41a08x" path="res://src/levels/game_view_root.gd" id="6_0kore"]
+[ext_resource type="Script" uid="uid://cbxbvmmjh2w5e" path="res://src/ui/hud/minimap.gd" id="9_tc86p"]
+
+[node name="MainGame" type="Node" unique_id=92880983]
+script = ExtResource("1_n4iq1")
+
+[node name="Systems" type="Node" parent="." unique_id=448418873]
+
+[node name="GameplayController" type="Node" parent="Systems" unique_id=1026193041]
+unique_name_in_owner = true
+script = ExtResource("1_tk58t")
+
+[node name="DungeonMapper" type="Node" parent="Systems" unique_id=729950502]
+unique_name_in_owner = true
+script = ExtResource("1_6yl8a")
+
+[node name="EntityFactory" type="Node" parent="Systems" unique_id=1800486428]
+unique_name_in_owner = true
+script = ExtResource("4_n4iq1")
+
+[node name="InventoryManager" type="Node" parent="Systems" unique_id=445908714]
+unique_name_in_owner = true
+script = ExtResource("5_l0hoa")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1766948504]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -96.0
+offset_top = -26.0
+offset_right = -96.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.09019608, 0.06666667, 0.101960786, 1)
+
+[node name="GameViewRoot" type="Node2D" parent="." unique_id=778844295]
+script = ExtResource("6_0kore")
+
+[node name="Renders" type="Node2D" parent="GameViewRoot" unique_id=925614105]
+unique_name_in_owner = true
+
+[node name="CurrentRoomRoot" type="Node2D" parent="GameViewRoot" unique_id=528193130]
+unique_name_in_owner = true
+
+[node name="Left" type="Marker2D" parent="GameViewRoot/CurrentRoomRoot" unique_id=572561282]
+
+[node name="Front" type="Marker2D" parent="GameViewRoot/CurrentRoomRoot" unique_id=131411122]
+position = Vector2(32, 31)
+
+[node name="Right" type="Marker2D" parent="GameViewRoot/CurrentRoomRoot" unique_id=1197917965]
+position = Vector2(96, 0)
+
+[node name="MiddleRoomRoot" type="Node2D" parent="GameViewRoot" unique_id=175868199]
+unique_name_in_owner = true
+
+[node name="Left" type="Marker2D" parent="GameViewRoot/MiddleRoomRoot" unique_id=1843190911]
+position = Vector2(32, 32)
+
+[node name="Front" type="Marker2D" parent="GameViewRoot/MiddleRoomRoot" unique_id=712038295]
+position = Vector2(48, 47)
+
+[node name="Right" type="Marker2D" parent="GameViewRoot/MiddleRoomRoot" unique_id=1319383227]
+position = Vector2(80, 32)
+
+[node name="FarRoomRoot" type="Node2D" parent="GameViewRoot" unique_id=1393854715]
+unique_name_in_owner = true
+
+[node name="Left" type="Marker2D" parent="GameViewRoot/FarRoomRoot" unique_id=1786088588]
+position = Vector2(48, 48)
+
+[node name="Front" type="Marker2D" parent="GameViewRoot/FarRoomRoot" unique_id=886635768]
+position = Vector2(56, 55)
+
+[node name="Right" type="Marker2D" parent="GameViewRoot/FarRoomRoot" unique_id=117880258]
+position = Vector2(72, 48)
+
+[node name="MinimapView" type="SubViewport" parent="." unique_id=219459964]
+disable_3d = true
+transparent_bg = true
+size = Vector2i(64, 64)
+
+[node name="LevelRoot" type="Node2D" parent="MinimapView" unique_id=1350771819]
+unique_name_in_owner = true
+
+[node name="FloorLayer" type="TileMapLayer" parent="MinimapView/LevelRoot" unique_id=1941899104]
+unique_name_in_owner = true
+tile_set = ExtResource("2_6n4xl")
+
+[node name="OpeningsRoot" type="Node2D" parent="MinimapView/LevelRoot" unique_id=888588687]
+unique_name_in_owner = true
+
+[node name="ItemRoot" type="Node2D" parent="MinimapView/LevelRoot" unique_id=1533383942]
+unique_name_in_owner = true
+
+[node name="EnemyRoot" type="Node2D" parent="MinimapView/LevelRoot" unique_id=1176364006]
+unique_name_in_owner = true
+
+[node name="WorldObjectRoot" type="Node2D" parent="MinimapView/LevelRoot" unique_id=202930267]
+unique_name_in_owner = true
+
+[node name="Player" parent="MinimapView/LevelRoot" unique_id=528574300 instance=ExtResource("5_tk58t")]
+unique_name_in_owner = true
+
+[node name="Minimap" type="TextureRect" parent="." unique_id=1004206539 node_paths=PackedStringArray("viewport")]
+custom_minimum_size = Vector2(64, 64)
+offset_left = 160.0
+offset_right = 224.0
+offset_bottom = 64.0
+script = ExtResource("9_tc86p")
+viewport = NodePath("../MinimapView")
+
+[node name="HudLayer" type="CanvasLayer" parent="." unique_id=1304263023]
+visible = false
+
+[node name="HudRoot" type="Control" parent="HudLayer" unique_id=102261961]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="HudLayer/HudRoot" unique_id=200942179]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 93.0
+offset_bottom = 45.0
+theme_override_font_sizes/normal_font_size = 8
+text = "WASD - move/strafe
+QE - rotate
+
+"
+
+[node name="Message" type="RichTextLabel" parent="HudLayer/HudRoot" unique_id=1862814702]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 44.0
+offset_right = 93.0
+offset_bottom = 85.0
+theme_override_font_sizes/normal_font_size = 8
+
+[node name="Inventory" type="RichTextLabel" parent="HudLayer/HudRoot" unique_id=1011877962]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 76.0
+offset_right = 93.0
+offset_bottom = 117.0
+theme_override_font_sizes/normal_font_size = 8
+text = "Inventory"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=981647845]
+position = Vector2(64, 64)

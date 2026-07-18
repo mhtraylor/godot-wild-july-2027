@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://eh358w1c5llp"]
+
+[ext_resource type="Script" uid="uid://dtiosv0tpi10q" path="res://src/levels/render_pieces/render_piece.gd" id="1_wf8kd"]
+[ext_resource type="Texture2D" uid="uid://ty14xw366lcg" path="res://assets/art/test-view-tiles.png" id="2_rstxy"]
+
+[node name="FarOpen" type="Node2D" unique_id=314707048]
+script = ExtResource("1_wf8kd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070674986]
+unique_name_in_owner = true
+texture = ExtResource("2_rstxy")
+centered = false
+region_enabled = true
+region_rect = Rect2(106, 0, 8, 30)

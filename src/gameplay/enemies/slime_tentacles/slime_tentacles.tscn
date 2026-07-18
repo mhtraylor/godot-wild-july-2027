@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://5tftamii1ume"]
+
+[ext_resource type="PackedScene" uid="uid://dhc6w26m12y23" path="res://src/gameplay/enemies/enemy.tscn" id="1_ahjck"]
+[ext_resource type="Texture2D" uid="uid://bd28mdn4jjbiq" path="res://assets/art/enemies/slime-tentacles.png" id="2_w6ypo"]
+
+[node name="SlimeTentacles" unique_id=731104336 instance=ExtResource("1_ahjck")]
+screen_sprite = ExtResource("2_w6ypo")

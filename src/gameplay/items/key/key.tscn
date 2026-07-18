@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c5d15pa6cnmlf"]
+
+[ext_resource type="PackedScene" uid="uid://3np6u2voosh" path="res://src/gameplay/items/item.tscn" id="1_22otp"]
+[ext_resource type="Script" uid="uid://n1gquruwudo7" path="res://src/gameplay/items/key/key.gd" id="2_td2b8"]
+
+[node name="Key" unique_id=2141145032 instance=ExtResource("1_22otp")]
+script = ExtResource("2_td2b8")

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bc3rxpan4fcng"]
+
+[ext_resource type="PackedScene" uid="uid://bbtyuhn8p6qh2" path="res://src/gameplay/world_objects/world_object.tscn" id="1_57dbq"]
+
+[node name="Statue" unique_id=2078481926 instance=ExtResource("1_57dbq")]

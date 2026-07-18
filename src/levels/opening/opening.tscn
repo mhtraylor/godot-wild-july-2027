@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://blevnh7tujd6l"]
+
+[ext_resource type="Script" uid="uid://sju15wnv58l2" path="res://src/levels/opening/opening.gd" id="1_wng1k"]
+[ext_resource type="Texture2D" uid="uid://cxxmajuvh485d" path="res://assets/art/test-sprites.png" id="2_arkjj"]
+
+[node name="Opening" type="Node2D" unique_id=1602183651]
+script = ExtResource("1_wng1k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=408216872]
+unique_name_in_owner = true
+texture = ExtResource("2_arkjj")
+region_enabled = true
+region_rect = Rect2(1, 1, 2, 2)

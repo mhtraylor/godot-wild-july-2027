@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://xkntvo6js7cb"]
+
+[ext_resource type="Script" uid="uid://dtiosv0tpi10q" path="res://src/levels/render_pieces/render_piece.gd" id="1_m7dkl"]
+[ext_resource type="Texture2D" uid="uid://ty14xw366lcg" path="res://assets/art/test-view-tiles.png" id="2_yrs2s"]
+
+[node name="MiddleEnd" type="Node2D" unique_id=314707048]
+script = ExtResource("1_m7dkl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070674986]
+unique_name_in_owner = true
+texture = ExtResource("2_yrs2s")
+centered = false
+region_enabled = true
+region_rect = Rect2(98, 31, 32, 32)

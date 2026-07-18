@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cbxmayfjrhfhi"]
+
+[ext_resource type="PackedScene" uid="uid://bbtyuhn8p6qh2" path="res://src/gameplay/world_objects/world_object.tscn" id="1_lb0w2"]
+[ext_resource type="Script" uid="uid://bkfqb2sp617n8" path="res://src/gameplay/world_objects/goal/goal.gd" id="2_ay4js"]
+
+[node name="Goal" unique_id=2078481926 instance=ExtResource("1_lb0w2")]
+script = ExtResource("2_ay4js")
+
+[node name="Sprite2D" parent="." index="0" unique_id=221269379]
+region_rect = Rect2(20, 4, 4, 4)

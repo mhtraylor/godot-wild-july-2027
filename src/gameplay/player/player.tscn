@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cmh1018ef45jx"]
+
+[ext_resource type="Script" uid="uid://cwud2idlwnyps" path="res://src/gameplay/player/player.gd" id="1_64h4j"]
+[ext_resource type="Texture2D" uid="uid://cxxmajuvh485d" path="res://assets/art/test-sprites.png" id="2_k2146"]
+
+[node name="Player" type="Node2D" unique_id=528574300]
+script = ExtResource("1_64h4j")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2059743929]
+unique_name_in_owner = true
+texture = ExtResource("2_k2146")
+region_enabled = true
+region_rect = Rect2(16, 4, 4, 4)

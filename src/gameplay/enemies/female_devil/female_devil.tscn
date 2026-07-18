@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ct10b1363ymec"]
+
+[ext_resource type="PackedScene" uid="uid://dhc6w26m12y23" path="res://src/gameplay/enemies/enemy.tscn" id="1_d1kno"]
+[ext_resource type="Texture2D" uid="uid://u05sofqbaigw" path="res://assets/art/enemies/female-devil.png" id="2_ewd0b"]
+
+[node name="FemaleDevil" unique_id=731104336 instance=ExtResource("1_d1kno")]
+type = 1
+screen_sprite = ExtResource("2_ewd0b")
